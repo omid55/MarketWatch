@@ -1,0 +1,6 @@
+{
+  "name": "Meridian 500",
+  "description": "Live market tracker for the top 10 largest S&P 500 stocks by market capitalization, featuring real-time quotes, intraday price charts, and index concentration analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
